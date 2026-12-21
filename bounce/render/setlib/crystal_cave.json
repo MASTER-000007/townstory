@@ -1,0 +1,14 @@
+{
+  "use": "glowing crystal cave: underground, treasure, magic, hidden world, mining, dragon lair, secret power source",
+  "look": "cave",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -14,
+    -10,
+    14,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

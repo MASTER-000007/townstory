@@ -1,0 +1,14 @@
+{
+  "use": "alien planet: other world, space trip, ufo landing, aliens, portal destination, moon base",
+  "look": "alien",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [
+    -18,
+    -10,
+    18,
+    10
+  ],
+  "lanes": [],
+  "spots": []
+}

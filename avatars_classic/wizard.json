@@ -1,0 +1,20 @@
+{
+  "name": "wizard",
+  "role": "the wizard: purple robe, tall hat",
+  "height": 1.1,
+  "body_colors": {
+    "head": "#e3b48e",
+    "torso": "#e3b48e",
+    "left_arm": "#e3b48e",
+    "right_arm": "#e3b48e",
+    "left_leg": "#e3b48e",
+    "right_leg": "#e3b48e"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    101712749746998,
+    114139072462798
+  ],
+  "shirt": 7420745613,
+  "pants": 17629378418
+}

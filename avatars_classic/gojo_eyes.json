@@ -1,0 +1,17 @@
+{
+  "name": "gojo_eyes",
+  "role": "Gojo Satoru without blindfold (bright blue eyes, white hair, black uniform)",
+  "height": 1.18,
+  "source_glb": "gojo_roblox_gfx.glb",
+  "body_colors": {
+    "head": "#E8B185",
+    "torso": "#E8B185",
+    "left_arm": "#E8B185",
+    "right_arm": "#E8B185",
+    "left_leg": "#E8B185",
+    "right_leg": "#E8B185"
+  },
+  "outfit": null,
+  "face": null,
+  "accessories": []
+}

@@ -1,0 +1,9 @@
+{
+  "use": "city street at dusk, monster attack, kaiju, big fight, evacuation, skyline, heroes, power showdown",
+  "look": "dusk",
+  "surface": "concrete",
+  "ambience": ["amb_street", 30],
+  "stage": [-14, -6, 14, 12],
+  "lanes": [],
+  "spots": []
+}

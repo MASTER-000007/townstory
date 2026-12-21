@@ -1,0 +1,10 @@
+{
+  "use": "the town square of the anime-power town: the giant Power Distribution Machine on a dais, shops around, crowds, celebrations",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": ["amb_street", 30],
+  "stage": [-24, -8, 24, 12],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

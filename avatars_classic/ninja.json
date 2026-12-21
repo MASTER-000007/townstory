@@ -1,0 +1,19 @@
+{
+  "name": "ninja",
+  "role": "the ninja: all black, red headband",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#1c1c22",
+    "torso": "#1c1c22",
+    "left_arm": "#1c1c22",
+    "right_arm": "#1c1c22",
+    "left_leg": "#1c1c22",
+    "right_leg": "#1c1c22"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    71242032892085
+  ],
+  "shirt": 5861582728,
+  "pants": 3890514537
+}

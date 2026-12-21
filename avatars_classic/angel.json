@@ -1,0 +1,19 @@
+{
+  "name": "angel",
+  "role": "the angel: all white, golden halo",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#fde7d0",
+    "torso": "#fde7d0",
+    "left_arm": "#fde7d0",
+    "right_arm": "#fde7d0",
+    "left_leg": "#fde7d0",
+    "right_leg": "#fde7d0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    82563746282309
+  ],
+  "shirt": 5758521776,
+  "pants": 7183105222
+}

@@ -1,0 +1,19 @@
+{
+  "name": "king",
+  "role": "the king: gold crown, royal purple",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#e8b98a",
+    "torso": "#e8b98a",
+    "left_arm": "#e8b98a",
+    "right_arm": "#e8b98a",
+    "left_leg": "#e8b98a",
+    "right_leg": "#e8b98a"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    63690008
+  ],
+  "shirt": 5163409072,
+  "pants": 7718540287
+}

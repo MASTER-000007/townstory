@@ -1,0 +1,14 @@
+{
+  "use": "city rooftop at dusk or night: skyline, water tank, secret meetings, chases, heroes, confessions, fireworks",
+  "look": "dusk",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -14,
+    -8,
+    14,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}

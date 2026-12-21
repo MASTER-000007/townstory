@@ -1,0 +1,19 @@
+{
+  "name": "zombie",
+  "role": "the zombie: sickly green, torn clothes",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#8fae7a",
+    "torso": "#8fae7a",
+    "left_arm": "#8fae7a",
+    "right_arm": "#8fae7a",
+    "left_leg": "#8fae7a",
+    "right_leg": "#8fae7a"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    119537025570923
+  ],
+  "shirt": 6456894334,
+  "pants": 6460587931
+}

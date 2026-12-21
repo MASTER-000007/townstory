@@ -1,0 +1,19 @@
+{
+  "name": "ghost",
+  "role": "the ghost: pale blue-white, glowing halo",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#eef4ff",
+    "torso": "#eef4ff",
+    "left_arm": "#eef4ff",
+    "right_arm": "#eef4ff",
+    "left_leg": "#eef4ff",
+    "right_leg": "#eef4ff"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    6794704014
+  ],
+  "shirt": 5048723987,
+  "pants": 6148824386
+}

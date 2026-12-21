@@ -1,0 +1,19 @@
+{
+  "name": "alien",
+  "role": "the alien: green skin, two antennae",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#7bd34f",
+    "torso": "#7bd34f",
+    "left_arm": "#7bd34f",
+    "right_arm": "#7bd34f",
+    "left_leg": "#7bd34f",
+    "right_leg": "#7bd34f"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    78195816190825
+  ],
+  "shirt": 2072082108,
+  "pants": 4158128641
+}

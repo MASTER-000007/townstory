@@ -1,0 +1,19 @@
+{
+  "name": "robot",
+  "role": "the robot: steel body, antenna and bolts",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#aab8c8",
+    "torso": "#aab8c8",
+    "left_arm": "#aab8c8",
+    "right_arm": "#aab8c8",
+    "left_leg": "#aab8c8",
+    "right_leg": "#aab8c8"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14603381296
+  ],
+  "shirt": 18454240818,
+  "pants": 6432414011
+}

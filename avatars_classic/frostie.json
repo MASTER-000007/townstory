@@ -1,0 +1,19 @@
+{
+  "name": "frostie",
+  "role": "Frostie: ice-blue skin, frost crown",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#cfeeff",
+    "torso": "#cfeeff",
+    "left_arm": "#cfeeff",
+    "right_arm": "#cfeeff",
+    "left_leg": "#cfeeff",
+    "right_leg": "#cfeeff"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    12596049503
+  ],
+  "shirt": 10837896774,
+  "pants": 4158128641
+}

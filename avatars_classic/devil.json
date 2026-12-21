@@ -1,0 +1,20 @@
+{
+  "name": "devil",
+  "role": "the little devil: red skin, horns",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#dc2f27",
+    "torso": "#dc2f27",
+    "left_arm": "#dc2f27",
+    "right_arm": "#dc2f27",
+    "left_leg": "#dc2f27",
+    "right_leg": "#dc2f27"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    74671705389941,
+    17844708555
+  ],
+  "shirt": 6279185229,
+  "pants": 5346881935
+}

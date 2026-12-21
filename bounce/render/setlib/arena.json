@@ -1,0 +1,14 @@
+{
+  "use": "battle arena / stadium: tournament, duel, power contest, boss fight, talent show, big final",
+  "look": "dusk",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [
+    -12,
+    -10,
+    12,
+    8
+  ],
+  "lanes": [],
+  "spots": []
+}
